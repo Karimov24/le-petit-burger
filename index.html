@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Le Petit Burger – Fast Food Restaurant</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="container nav-container">
+    <a href="#home" class="logo">Le Petit Burger</a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#menu" class="btn btn-order">Order Online</a>
+    <!-- Cart Icon -->
+<button class="cart-icon" id="cartToggle" aria-label="Open cart">
+  <i class="fas fa-shopping-cart"></i>
+  <span class="cart-count" id="cartCount">0</span>
+</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <h1>Fast Food <span>Restaurant</span></h1>
+      <p>Fresh ingredients, bold flavours, and a whole lot of love — crafted just for you. Dine in, take out, or order online.</p>
+      <a href="#menu" class="btn btn-hero">Explore Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features">
+  <div class="container features-grid">
+    <div class="feature-card">
+      <i class="fas fa-utensils"></i>
+      <h3>Fresh Ingredients</h3>
+      <p>We source locally every morning to keep your meal as fresh as it gets.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-shipping-fast"></i>
+      <h3>Fast Delivery</h3>
+      <p>Hot food at your door in 30 minutes or your next order is free.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-star"></i>
+      <h3>Top Rated</h3>
+      <p>4.9 ⭐ on Google with over 2,000 happy customers and counting.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Menu</span>
+      <h2>Pick Your Favourite</h2>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-cat="all">All</button>
+      <button class="tab-btn" data-cat="burgers">Burgers</button>
+      <button class="tab-btn" data-cat="sides">Sides</button>
+      <button class="tab-btn" data-cat="drinks">Drinks</button>
+      <button class="tab-btn" data-cat="desserts">Desserts</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+
+  <!-- Burgers -->
+  <div class="menu-card" data-cat="burgers">
+    <div class="menu-img"><img src="gallery1.jpg" alt="Classic Smash Burger"/></div>
+    <div class="menu-info">
+      <h3>Classic Smash Burger</h3>
+      <p>Juicy beef patty, cheddar, pickles &amp; special sauce</p>
+      <div class="menu-footer">
+        <span class="price">$9.99</span>
+        <button
+          class="btn-add"
+          data-name="Classic Smash Burger"
+          data-price="9.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="burgers">
+    <div class="menu-img"><img src="gallery2.jpg" alt="BBQ Bacon Burger"/></div>
+    <div class="menu-info">
+      <h3>BBQ Bacon Burger</h3>
+      <p>Smoky BBQ, crispy bacon, caramelised onion</p>
+      <div class="menu-footer">
+        <span class="price">$12.49</span>
+        <button
+          class="btn-add"
+          data-name="BBQ Bacon Burger"
+          data-price="12.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="burgers">
+    <div class="menu-img"><img src="gallery3.jpg" alt="Veggie Delight"/></div>
+    <div class="menu-info">
+      <h3>Veggie Delight</h3>
+      <p>Black bean patty, avocado, fresh lettuce &amp; tomato</p>
+      <div class="menu-footer">
+        <span class="price">$10.49</span>
+        <button
+          class="btn-add"
+          data-name="Veggie Delight"
+          data-price="10.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="burgers">
+    <div class="menu-img"><img src="gallery4.jpg" alt="Spicy Habanero"/></div>
+    <div class="menu-info">
+      <h3>Spicy Habanero</h3>
+      <p>Double beef, habanero sauce, jalapeños &amp; pepper jack</p>
+      <div class="menu-footer">
+        <span class="price">$13.99</span>
+        <button
+          class="btn-add"
+          data-name="Spicy Habanero"
+          data-price="13.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sides -->
+  <div class="menu-card" data-cat="sides">
+    <div class="menu-img"><img src="fries.jpg" alt="Crispy Fries"/></div>
+    <div class="menu-info">
+      <h3>Crispy Fries</h3>
+      <p>Golden shoestring fries with sea salt</p>
+      <div class="menu-footer">
+        <span class="price">$3.99</span>
+        <button
+          class="btn-add"
+          data-name="Crispy Fries"
+          data-price="3.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="sides">
+    <div class="menu-img"><img src="onion-rings.jpg" alt="Onion Rings"/></div>
+    <div class="menu-info">
+      <h3>Onion Rings</h3>
+      <p>Beer-battered onion rings, served with dip</p>
+      <div class="menu-footer">
+        <span class="price">$4.49</span>
+        <button
+          class="btn-add"
+          data-name="Onion Rings"
+          data-price="4.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="sides">
+    <div class="menu-img"><img src="salad.jpg" alt="Garden Salad"/></div>
+    <div class="menu-info">
+      <h3>Garden Salad</h3>
+      <p>Mixed greens, cherry tomatoes, vinaigrette</p>
+      <div class="menu-footer">
+        <span class="price">$5.99</span>
+        <button
+          class="btn-add"
+          data-name="Garden Salad"
+          data-price="5.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drinks -->
+  <div class="menu-card" data-cat="drinks">
+    <div class="menu-img"><img src="soda.jpg" alt="Fountain Soda"/></div>
+    <div class="menu-info">
+      <h3>Fountain Soda</h3>
+      <p>Coke, Diet Coke, Sprite, Fanta (large)</p>
+      <div class="menu-footer">
+        <span class="price">$2.49</span>
+        <button
+          class="btn-add"
+          data-name="Fountain Soda"
+          data-price="2.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="drinks">
+    <div class="menu-img"><img src="fresh-lemonade.jpg" alt="Fresh Lemonade"/></div>
+    <div class="menu-info">
+      <h3>Fresh Lemonade</h3>
+      <p>Hand-squeezed lemon, honey &amp; mint</p>
+      <div class="menu-footer">
+        <span class="price">$3.99</span>
+        <button
+          class="btn-add"
+          data-name="Fresh Lemonade"
+          data-price="3.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="drinks">
+    <div class="menu-img"><img src="iced-coffee.jpg" alt="Iced Coffee"/></div>
+    <div class="menu-info">
+      <h3>Iced Coffee</h3>
+      <p>Cold-brew espresso over ice with oat milk</p>
+      <div class="menu-footer">
+        <span class="price">$4.49</span>
+        <button
+          class="btn-add"
+          data-name="Iced Coffee"
+          data-price="4.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desserts -->
+  <div class="menu-card" data-cat="desserts">
+    <div class="menu-img"><img src="vanilla-soft-serve.jpg" alt="Vanilla Soft Serve"/></div>
+    <div class="menu-info">
+      <h3>Vanilla Soft Serve</h3>
+      <p>Classic creamy cone or cup</p>
+      <div class="menu-footer">
+        <span class="price">$2.99</span>
+        <button
+          class="btn-add"
+          data-name="Vanilla Soft Serve"
+          data-price="2.99"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-cat="desserts">
+    <div class="menu-img"><img src="cheesecake-slice.jpg" alt="Cheesecake Slice"/></div>
+    <div class="menu-info">
+      <h3>Cheesecake Slice</h3>
+      <p>New York style with strawberry coulis</p>
+      <div class="menu-footer">
+        <span class="price">$5.49</span>
+        <button
+          class="btn-add"
+          data-name="Cheesecake Slice"
+          data-price="5.49"
+        >
+          Add +
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section" id="about">
+  <div class="container about-inner">
+    <div class="about-image">
+      <img src="gallery2.jpg" alt="Our Restaurant" />
+      <div class="about-badge">Since 2010</div>
+    </div>
+    <div class="about-text">
+      <span class="section-tag">Our Story</span>
+      <h2>Passion on a Bun</h2>
+      <p>Le Petit Burger was born in 2012 from a small street food stand tucked along a lively corner in New York. Inspired by the charm of French bistros, our founder, Antoine Laurent, had a simple vision: bring together the elegance of French flavors with the comfort of classic burgers.</p>
+      <p>What began as a humble weekend stand quickly became a local favorite, growing into several cozy spots across the city. Every burger is carefully crafted with fresh ingredients, every bun is baked daily, and every sauce is prepared from Antoine’s original recipes — first written in a small notebook that still sits proudly in our kitchen today</p>
+      <p>At Le Petit Burger, we believe great food doesn’t need to be complicated — just honest ingredients, thoughtful preparation, and a touch of French passion in every bite.</p>
+      <ul class="about-list">
+        <li><i class="fas fa-check-circle"></i> 100% Halal certified meat</li>
+        <li><i class="fas fa-check-circle"></i> No artificial preservatives</li>
+        <li><i class="fas fa-check-circle"></i> Locally sourced produce</li>
+        <li><i class="fas fa-check-circle"></i> Family-friendly environment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Gallery</span>
+      <h2>A Feast for the Eyes</h2>
+    </div>
+    <div class="slider-wrapper">
+      <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-track-container">
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide"><img src="hero-bg.jpg"     alt="Burger"/></div>
+          <div class="slide"><img src="gallery1.jpg"    alt="Food 2"/></div>
+          <div class="slide"><img src="gallery2.jpg"    alt="Food 3"/></div>
+          <div class="slide"><img src="gallery3.jpg"    alt="Food 4"/></div>
+          <div class="slide"><img src="gallery4.jpg"    alt="Food 5"/></div>
+          <div class="slide"><img src="fries.jpg"       alt="Crispy Fries"/></div>
+          <div class="slide"><img src="onion-rings.jpg" alt="Onion Rings"/></div>
+          <div class="slide"><img src="salad.jpg"       alt="Garden Salad"/></div>
+          <div class="slide"><img src="soda.jpg"        alt="Fountain Soda"/></div>
+          <div class="slide"><img src="vanilla-soft-serve.jpg" alt="Vanilla Soft Serve"/></div>
+          <div class="slide"><img src="cheesecake-slice.jpg"   alt="Cheesecake Slice"/></div>
+          <div class="slide"><img src="fresh-lemonade.jpg"     alt="Fresh Lemonade"/></div>
+          <div class="slide"><img src="iced-coffee.jpg"        alt="Iced Coffee"/></div>
+        </div>
+      </div>
+      <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Contact Us</span>
+      <h2>Get In Touch</h2>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-form-wrap">
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="John Doe" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+          <div id="formSuccess" class="form-success" style="display:none">✅ Message sent! We'll be in touch soon.</div>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><h4>Address</h4><p>123 Burger Lane, Inwood, NY 10034</p></div></div>
+        <div class="info-item"><i class="fas fa-phone"></i><div><h4>Phone</h4><p>+1 (212) 555-0199</p></div></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>hello@LePetitBurger.com</p></div></div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3015.5!2d-73.9257!3d40.8676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDUyJzAzLjQiTiA3M8KwNTUnMzIuNSJX!5e0!3m2!1sen!2sus!4v1234567890"
+            width="100%" height="220" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="logo">Le Petit Burger</a>
+      <p>Good food, good mood. Visit us at any of our four New York locations.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-hours">
+      <h4>Business Hours</h4>
+      <table>
+        <tr><td>Mon – Thu</td><td>10:00 AM – 10:00 PM</td></tr>
+        <tr><td>Fri – Sat</td><td>10:00 AM – 12:00 AM</td></tr>
+        <tr><td>Sunday</td><td>11:00 AM – 9:00 PM</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Le Petit Burger Restaurant. All rights reserved. | Designed with ❤️ in New York</p>
+  </div>
+</footer>
+<!-- ===== CART DRAWER ===== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Your Order</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+
+  <div class="cart-body">
+    <ul class="cart-items" id="cartItems">
+      <!-- Items injected by JavaScript -->
+    </ul>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span>Total:</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <div class="cart-actions">
+      <button class="btn btn-clear" id="clearCart">Clear Cart</button>
+      <button class="btn btn-checkout" type="button">Checkout</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
